@@ -1,0 +1,82 @@
+<svg width="1440" height="2400" viewBox="0 0 1440 2400" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="1440" height="2400" fill="#F5F7FA"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="260" height="2400" fill="#111"/>
+  <text x="40" y="70" font-size="28" font-family="Inter" fill="#FFF">Auteur</text>
+
+  <!-- Sidebar Menu -->
+  <text x="40" y="150" font-size="16" fill="#FFF" font-family="Inter">Tableau de bord</text>
+  <text x="40" y="200" font-size="16" fill="#AAA" font-family="Inter">Mes articles</text>
+  <text x="40" y="250" font-size="16" fill="#AAA" font-family="Inter">Créer un article</text>
+  <text x="40" y="300" font-size="16" fill="#AAA" font-family="Inter">Statistiques</text>
+  <text x="40" y="350" font-size="16" fill="#AAA" font-family="Inter">Déconnexion</text>
+
+  <!-- Header -->
+  <text x="300" y="60" font-size="24" font-family="Inter" fill="#111">Bienvenue, Auteur</text>
+  <rect x="1300" y="20" width="60" height="60" rx="30" fill="#CCC"/>
+
+  <!-- Graphique 1 -->
+  <rect x="300" y="120" width="500" height="260" rx="20" fill="#FFF" stroke="#EEE"/>
+  <text x="320" y="160" font-size="18" font-family="Inter" fill="#111">Vues par mois</text>
+
+  <!-- Graphique 2 -->
+  <rect x="840" y="120" width="500" height="260" rx="20" fill="#FFF" stroke="#EEE"/>
+  <text x="860" y="160" font-size="18" font-family="Inter" fill="#111">Articles publiés / mois</text>
+
+  <!-- Tableau Articles -->
+  <rect x="300" y="420" width="1040" height="700" rx="20" fill="#FFF" stroke="#EEE"/>
+  <text x="320" y="460" font-size="20" font-family="Inter" fill="#111">Mes articles</text>
+
+  <!-- Table Header -->
+  <text x="330" y="520" font-size="16" fill="#555" font-family="Inter">Titre</text>
+  <text x="700" y="520" font-size="16" fill="#555" font-family="Inter">Statut</text>
+  <text x="820" y="520" font-size="16" fill="#555" font-family="Inter">Vues</text>
+  <text x="900" y="520" font-size="16" fill="#555" font-family="Inter">Date</text>
+  <text x="1050" y="520" font-size="16" fill="#555" font-family="Inter">Actions</text>
+
+  <!-- Ligne 1 -->
+  <text x="330" y="580" font-size="16" fill="#111" font-family="Inter">Comment créer un blog ?</text>
+  <text x="700" y="580" font-size="14" fill="#0A84FF" font-family="Inter">Publié</text>
+  <text x="820" y="580" font-size="14" fill="#777" font-family="Inter">14K</text>
+  <text x="900" y="580" font-size="14" fill="#777" font-family="Inter">12/01/2025</text>
+
+  <!-- Actions -->
+  <rect x="1050" y="560" width="60" height="30" rx="6" fill="#0A84FF"/>
+  <text x="1065" y="580" font-size="14" fill="#FFF" font-family="Inter">Éditer</text>
+
+  <rect x="1120" y="560" width="80" height="30" rx="6" fill="#EEE"/>
+  <text x="1135" y="580" font-size="14" fill="#111" font-family="Inter">Archiver</text>
+
+  <rect x="1210" y="560" width="80" height="30" rx="6" fill="#FF5555"/>
+  <text x="1230" y="580" font-size="14" fill="#FFF" font-family="Inter">Suppr.</text>
+
+  <!-- Formulaire -->
+  <rect x="300" y="1200" width="1040" height="900" rx="20" fill="#FFF" stroke="#EEE"/>
+  <text x="320" y="1240" font-size="22" font-family="Inter" fill="#111">Créer un nouvel article</text>
+
+  <!-- Form fields -->
+  <text x="320" y="1300" font-size="16" fill="#333" font-family="Inter">Titre :</text>
+  <rect x="320" y="1320" width="600" height="45" rx="8" fill="#EFEFEF"/>
+
+  <text x="320" y="1390" font-size="16" fill="#333" font-family="Inter">Image :</text>
+  <rect x="320" y="1410" width="300" height="45" rx="8" fill="#EFEFEF"/>
+  <text x="330" y="1438" font-size="14" fill="#777" font-family="Inter">Uploader une image...</text>
+
+  <text x="320" y="1500" font-size="16" fill="#333" font-family="Inter">Catégorie :</text>
+  <rect x="320" y="1520" width="300" height="45" rx="8" fill="#EFEFEF"/>
+  <text x="330" y="1548" font-size="14" fill="#777" font-family="Inter">Sélectionner...</text>
+
+  <text x="320" y="1600" font-size="16" fill="#333" font-family="Inter">Contenu :</text>
+  <rect x="320" y="1620" width="960" height="400" rx="12" fill="#F4F4F4"/>
+
+  <!-- Buttons -->
+  <rect x="320" y="2050" width="200" height="50" rx="10" fill="#0A84FF"/>
+  <text x="380" y="2082" font-size="16" fill="#FFF" font-family="Inter">Publier</text>
+
+  <rect x="540" y="2050" width="250" height="50" rx="10" fill="#EEE"/>
+  <text x="600" y="2082" font-size="16" fill="#111" font-family="Inter">Enregistrer brouillon</text>
+
+</svg>

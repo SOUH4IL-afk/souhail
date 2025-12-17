@@ -1,0 +1,70 @@
+<!-- Save as blog_mobile.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1200" viewBox="0 0 375 1200">
+  <defs>
+    <style>
+      .bg{fill:#FFFFFF}
+      .muted{fill:#6B7280;font-family:Inter, Arial, sans-serif}
+      .title{fill:#0F1724;font-family:Inter, Arial, sans-serif;font-weight:700}
+      .h1{font-size:28px}
+      .h3{font-size:16px}
+      .body{font-size:14px;fill:#1F2937}
+      .tag-filled{fill:#E3E8FD}
+      .tag-text{fill:#3B4CD4;font-size:12px;font-weight:600}
+      .btn-accent{fill:#FFB545}
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="375" height="1200"/>
+
+  <!-- Mobile Header -->
+  <rect x="0" y="0" width="375" height="64" fill="#FFFFFF"/>
+  <text x="16" y="40" class="title" style="font-size:18px">MyBlog</text>
+  <rect x="320" y="18" width="36" height="28" rx="6" fill="#4A65F6"/>
+  <text x="338" y="36" text-anchor="middle" fill="#fff" style="font-size:12px;font-family:Inter, Arial, sans-serif">In</text>
+
+  <!-- Hero -->
+  <rect x="16" y="84" width="343" height="180" rx="12" fill="#CBD5E1"/>
+  <text x="32" y="150" class="title h1">Les tendances UI 2025</text>
+
+  <!-- Tags (horizontal scroll area visual) -->
+  <g transform="translate(16,280)">
+    <rect x="0" y="0" rx="16" width="80" height="36" fill="#E3E8FD"/>
+    <text x="40" y="24" text-anchor="middle" class="tag-text">Tous</text>
+
+    <rect x="96" y="0" rx="16" width="110" height="36" fill="#ffffff" stroke="#E5E7EB"/>
+    <text x="151" y="24" text-anchor="middle" class="muted" style="font-size:13px">Technologie</text>
+
+    <rect x="212" y="0" rx="16" width="90" height="36" fill="#ffffff" stroke="#E5E7EB"/>
+    <text x="257" y="24" text-anchor="middle" class="muted" style="font-size:13px">Design</text>
+  </g>
+
+  <!-- Articles list -->
+  <g transform="translate(16,340)">
+    <!-- Card 1 -->
+    <g transform="translate(0,0)">
+      <rect x="0" y="0" width="343" height="180" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <rect x="12" y="12" width="319" height="96" rx="8" fill="#CBD5E1"/>
+      <text x="24" y="130" class="title h3">Article mobile title 1</text>
+      <text x="24" y="150" class="muted" style="font-size:13px">Brève description de l'article...</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(0,220)">
+      <rect x="0" y="0" width="343" height="180" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <rect x="12" y="12" width="319" height="96" rx="8" fill="#CBD5E1"/>
+      <text x="24" y="130" class="title h3">Article mobile title 2</text>
+      <text x="24" y="150" class="muted" style="font-size:13px">Brève description de l'article...</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(0,440)">
+      <rect x="0" y="0" width="343" height="180" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <rect x="12" y="12" width="319" height="96" rx="8" fill="#CBD5E1"/>
+      <text x="24" y="130" class="title h3">Article mobile title 3</text>
+      <text x="24" y="150" class="muted" style="font-size:13px">Brève description de l'article...</text>
+    </g>
+  </g>
+
+  <text x="16" y="1040" class="muted" style="font-size:12px">© 2025 MyBlog</text>
+
+</svg>

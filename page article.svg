@@ -1,0 +1,54 @@
+<!-- ========================= -->
+<!-- PAGE ARTICLE — SIMPLE PRO -->
+<!-- ========================= -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2000" viewBox="0 0 1440 2000">
+  <defs>
+    <style>
+      .bg { fill:#F7F8FA; }
+      .title { fill:#0F172A; font-family:Inter, Arial; font-size:42px; font-weight:700; }
+      .meta { fill:#6B7280; font-family:Inter, Arial; font-size:16px; }
+      .body { fill:#1F2937; font-family:Inter, Arial; font-size:19px; line-height:1.6; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="1440" height="2000"/>
+
+  <!-- Header -->
+  <rect width="1440" height="88" fill="#FFFFFF"/>
+  <text x="48" y="53" style="font-family:Inter;font-size:24px;font-weight:800;fill:#3B4CD4">MyBlog</text>
+
+  <!-- ARTICLE SECTION -->
+  <g transform="translate(80,140)">
+
+    <!-- ARTICLE TITLE -->
+    <text class="title">Titre de l’article — Page Article</text>
+
+    <!-- META -->
+    <text class="meta" y="42">Par Auteur • 12 Janvier 2025</text>
+
+    <!-- HERO IMAGE -->
+    <rect x="0" y="80" width="1280" height="500" rx="18" fill="#D1D5DB"/>
+
+    <!-- CONTENT -->
+    <text class="body" y="630" style="white-space:pre-line">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam blandit, lectus sed 
+congue pharetra, felis urna tincidunt turpis, vel feugiat neque lorem sed velit.
+
+Sed id dictum lectus, non hendrerit purus. Suspendisse potenti. Cras gravida augue non 
+nisl molestie, a facilisis odio interdum.
+
+Aenean vel tempor sapien. Suspendisse vitae semper justo. Vivamus elementum nisl eget 
+nunc tristique, in mattis eros molestie.
+    </text>
+
+  </g>
+
+  <!-- FOOTER -->
+  <g transform="translate(0,1750)">
+    <rect width="1440" height="250" fill="#FFFFFF"/>
+    <text x="80" y="45" class="meta">© 2025 — Mon Blog</text>
+  </g>
+
+</svg>
